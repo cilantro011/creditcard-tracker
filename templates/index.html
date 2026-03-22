@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<head>
+    <title> Credit card scraper</title>
+
+</head>
+
+<body>
+
+    {% for card in cards %}
+        <p> {{card.name}}</p>
+        <p> {{card.bonus}}</p>
+        <p> {{card['annual fee']}}</p>
+    {% endfor %}
+</body>
