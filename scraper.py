@@ -14,15 +14,22 @@ cards_data = []
 for card in product:
     name = card.find("h2", class_="product-box__title")
     bonus = card.find(attrs={"data-signup-bonus": True})
-    
+    annualfees = card.find(attrs={"data-fees-annual-value": True})
     if bonus is None:
         sub = "No Bonus"
     else:
         sub = bonus.text.strip()
+
+    if annualfees is None:
+        fees = "$0"
+    else:
+        fees = annualfees.text.strip()
     card = {
         "name": name.text.strip(),
         
-        "bonus": sub
+        "bonus": sub,
+
+        "annual fee": fees
     }
     cards_data.append(card)
 

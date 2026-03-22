@@ -1,46 +1,57 @@
 [
   {
     "name": "Capital One Venture Rewards Credit Card",
-    "bonus": "Enjoy a $250 travel credit & earn 75K bonus miles"
+    "bonus": "Enjoy a $250 travel credit & earn 75K bonus miles",
+    "annual fee": "$95"
   },
   {
     "name": "Wells Fargo Reflect® Card",
-    "bonus": "No Bonus"
+    "bonus": "No Bonus",
+    "annual fee": "$0"
   },
   {
     "name": "Capital One Venture X Rewards Credit Card",
-    "bonus": "Earn 75,000 bonus miles"
+    "bonus": "Earn 75,000 bonus miles",
+    "annual fee": "$395"
   },
   {
     "name": "American Express® Gold Card",
-    "bonus": "As High As 100,000 points. Find Out Your Offer."
+    "bonus": "As High As 100,000 points. Find Out Your Offer.",
+    "annual fee": "$325"
   },
   {
     "name": "Capital One Savor Cash Rewards Credit Card",
-    "bonus": "Earn a one-time $200 cash bonus"
+    "bonus": "Earn a one-time $200 cash bonus",
+    "annual fee": "$0"
   },
   {
     "name": "Blue Cash Everyday® Card from American Express",
-    "bonus": "As High As $200 Cash Back. Find Out Your Offer."
+    "bonus": "As High As $200 Cash Back. Find Out Your Offer.",
+    "annual fee": "$0"
   },
   {
     "name": "American Express Platinum Card®",
-    "bonus": "As High As 175,000 points. Find Out Your Offer."
+    "bonus": "As High As 175,000 points. Find Out Your Offer.",
+    "annual fee": "$895"
   },
   {
     "name": "Chase Sapphire Preferred® Card",
-    "bonus": "75,000 bonus points"
+    "bonus": "75,000 bonus points",
+    "annual fee": "$95"
   },
   {
     "name": "Discover it® Cash Back",
-    "bonus": "Cashback Match"
+    "bonus": "Cashback Match",
+    "annual fee": "$0"
   },
   {
     "name": "Capital One Platinum Secured Credit Card",
-    "bonus": "No Bonus"
+    "bonus": "No Bonus",
+    "annual fee": "$0"
   },
   {
     "name": "Wells Fargo Active Cash® Card",
-    "bonus": "$200 cash rewards"
+    "bonus": "$200 cash rewards",
+    "annual fee": "$0"
   }
 ]
