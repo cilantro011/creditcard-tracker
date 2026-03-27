@@ -1,14 +1,30 @@
 <!DOCTYPE html>
-<head>
+<html>
+<head >
+    <style>
+        .card{
+            background-color: rgb(72, 71, 71);
+            color: aqua;
+            padding:20px;
+            border-radius: 10px;
+            margin: 10px auto;
+            max-width: auto;
+
+
+        }
+    </style>
     <title> Credit card scraper</title>
 
 </head>
 
-<body>
+<body style ="background-color: black;">
 
     {% for card in cards %}
-        <p> {{card.name}}</p>
+    <div class="card">
+        <h2> {{card.name}}</h2>
         <p> {{card.bonus}}</p>
         <p> {{card['annual fee']}}</p>
+    </div>
     {% endfor %}
 </body>
+</html>
